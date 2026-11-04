@@ -1726,7 +1726,7 @@ SCP_EQ_Tools_enhancing_decisions_category = {
                     limit = {
                         is_embargoed_by = ROOT
                     }
-                    add_threat = 245
+                    add_threat = 25
                     set_temp_variable = { is_embargo_logic_used = 1 }
                 }
                 # If we are not embargoing any country, try adding threat from countries embargoing us
@@ -1738,7 +1738,7 @@ SCP_EQ_Tools_enhancing_decisions_category = {
                         limit = {
                             is_embargoing = ROOT
                         }
-                        add_threat = 245
+                        add_threat = 25
                         set_temp_variable = { is_embargo_logic_used = 1 }
                     }
                 }
@@ -1748,7 +1748,7 @@ SCP_EQ_Tools_enhancing_decisions_category = {
                         check_variable = { is_embargo_logic_used = 0 }
                     }
                     random_country = {
-                        add_threat = 245
+                        add_threat = 25
                     }
                 }
             }

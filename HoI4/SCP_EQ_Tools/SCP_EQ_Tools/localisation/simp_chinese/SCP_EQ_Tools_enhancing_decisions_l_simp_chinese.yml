@@ -127,7 +127,7 @@
  SCP_EQ_Tools_enhancing_decisions_update_focus_token_database_desc:0 "如果您重新生成了国策信息库，请使用该决议更新游戏内数据。通常情况下无需使用该决议。"
  SCP_EQ_Tools_enhancing_decisions_separator_diplomacy_and_faction:0 "外交、军事、国土与阵营"
  SCP_EQ_Tools_enhancing_decisions_separator_diplomacy_and_faction_desc:0 "管理您的外交策略、军事事务、国土、附属国和阵营中的盟友"
- SCP_EQ_Tools_enhancing_decisions_add_threat:0 "提升245点随机国家造成的全球紧张度"
+ SCP_EQ_Tools_enhancing_decisions_add_threat:0 "提升25点随机国家造成的全球紧张度"
  SCP_EQ_Tools_enhancing_decisions_add_threat_desc:0 "此天之亡我，非战之罪也"
  SCP_EQ_Tools_enhancing_decisions_lower_threat:0 "降低245点我国造成的全球紧张度"
  SCP_EQ_Tools_enhancing_decisions_lower_threat_desc:0 "非我也，兵也"
