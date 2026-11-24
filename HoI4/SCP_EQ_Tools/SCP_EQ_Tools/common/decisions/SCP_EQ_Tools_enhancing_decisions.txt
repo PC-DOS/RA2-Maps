@@ -742,6 +742,12 @@ SCP_EQ_Tools_enhancing_decisions_category = {
                 every_military_industrial_organization = {
                     add_mio_funds = 245245
                 }
+                every_character = {
+                    limit = {
+                        is_unit_leader = yes
+                    }
+                    gain_xp = 245245
+                }
             }
         }
     }
