@@ -754,6 +754,20 @@ SCP_EQ_Tools_generic_scripted_effects_remove_all_others_cores_and_claims_to_all_
     }
 }
 
+SCP_EQ_Tools_generic_scripted_effects_fix_manpower_overflow = {
+    if = {
+        limit = {
+            check_variable = { manpower_k < 0 }
+        }
+        while_loop_effect = {
+            limit = {
+                check_variable = { manpower_k < 500000 }
+            }
+            add_manpower = 2000000
+        }
+    }
+}
+
 # Parameter 1: temp_param_state_population_change_percentage
 # Parameter 2: temp_param_is_side_effect_handled
 SCP_EQ_Tools_generic_scripted_effects_change_state_population_by_percentage = {
@@ -1635,6 +1649,7 @@ SCP_EQ_Tools_generic_scripted_effects_send_onetime_support = {
     add_political_power = 1245
     # MP
     add_command_power = 1245
+    SCP_EQ_Tools_generic_scripted_effects_fix_manpower_overflow = yes
     add_manpower = 245245
     army_experience = 1245
     navy_experience = 1245
