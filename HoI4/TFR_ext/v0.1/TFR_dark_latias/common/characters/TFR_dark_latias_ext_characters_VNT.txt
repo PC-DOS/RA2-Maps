@@ -29,6 +29,14 @@ characters={
 			traits = {
 			}
 		}
+		country_leader={
+			ideology=totalism
+            desc=VNT_ypy_latios_desc
+			expire="1.1.1.1"
+			id=-1
+			traits = {
+			}
+		}
 	}
 	VNT_ypy_latios = {
 		portraits = {
@@ -38,14 +46,6 @@ characters={
 		}
 		country_leader={
 			ideology=southern_islands_liberalism
-            desc=VNT_ypy_latios_desc
-			expire="1.1.1.1"
-			id=-1
-			traits = {
-			}
-		}
-		country_leader={
-			ideology=totalism
             desc=VNT_ypy_latios_desc
 			expire="1.1.1.1"
 			id=-1
